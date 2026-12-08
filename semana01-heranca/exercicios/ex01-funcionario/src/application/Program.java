@@ -26,31 +26,25 @@ public class Program {
 			char ch = sc.next().charAt(0);
 			System.out.print("Digite o nome do Funcionario/Terceirizado: ");
 			sc.nextLine();
-			String name = sc.nextLine();
+			String nome = sc.nextLine();
 			System.out.print("Digite a quantidade de horas trabalhadas: ");
 			int horas = sc.nextInt();
 			System.out.print("Digite o valor recebido por horas: ");
 			double valorPorHoras = sc.nextDouble();
 		
 			if(ch == 'f') {
-				list.add(new Funcionario(name, horas, valorPorHoras));
+				list.add(new Funcionario(nome, horas, valorPorHoras));
 			} else {
 				System.out.print("Digite as despesas do Terceirizado: ");
 				double despesaAdicional = sc.nextDouble();
-				list.add(new FuncionarioTerceirizado(name, horas, valorPorHoras, despesaAdicional));
+				list.add(new FuncionarioTerceirizado(nome, horas, valorPorHoras, despesaAdicional));
 			}
 		}
 		
 		System.out.println("");
 		System.out.println("PAGAMENTOS:");
 		for (Funcionario func : list) {
-			double pagamento = func.pagamento();
-			if (func instanceof FuncionarioTerceirizado) {
-			    System.out.println("Terceirizado " + func.getName() + " $" + String.format("%.2f", pagamento));
-			} else {
-				System.out.println("Funcionario " + func.getName() + " $" + String.format("%.2f", pagamento));
-
-			}
+			System.out.println(func.tipo() + " " + func.getNome() + " $" + String.format("%.2f", func.pagamento()));
 		}
 		
 		sc.close();

@@ -7,8 +7,8 @@ public class ProdutoImportado extends Produto{
 		super();
 	}
 
-	public ProdutoImportado(String name, Double preco, Double taxaAlfandega) {
-		super(name, preco);
+	public ProdutoImportado(String nome, Double preco, Double taxaAlfandega) {
+		super(nome, preco);
 		this.taxaAlfandega = taxaAlfandega;
 	}
 
@@ -25,6 +25,6 @@ public class ProdutoImportado extends Produto{
 	}
 	@Override
 	public String etiqueta() {
-		return String.format(getName() + " - $%.2f", precoTotal());
+		return String.format("%s - $%.2f (Taxa de alfândega: $%.2f)", getNome(), precoTotal(), taxaAlfandega);
 	}
 }

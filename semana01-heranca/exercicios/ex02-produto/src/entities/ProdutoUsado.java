@@ -10,8 +10,8 @@ public class ProdutoUsado extends Produto{
 		super();
 	}
 
-	public ProdutoUsado(String name, Double preco, LocalDate dataFabricacao) {
-		super(name, preco);
+	public ProdutoUsado(String nome, Double preco, LocalDate dataFabricacao) {
+		super(nome, preco);
 		this.dataFabricacao = dataFabricacao;
 	}
 

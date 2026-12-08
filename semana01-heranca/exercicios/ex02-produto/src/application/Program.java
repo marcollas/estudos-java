@@ -28,21 +28,21 @@ public class Program {
 			char tipo = sc.next().charAt(0);
 			System.out.print("Digite o nome do produto: ");
 			sc.nextLine();
-			String name = sc.nextLine();
+			String nome = sc.nextLine();
 			System.out.print("Digite o preco do produto: ");
 			Double price = sc.nextDouble();
 			
 			if (tipo == 'i') {
 				System.out.print("Digite a taxa de alfandega: ");
 				Double taxaAlfandega = sc.nextDouble();
-				list.add(new ProdutoImportado(name, price, taxaAlfandega));
+				list.add(new ProdutoImportado(nome, price, taxaAlfandega));
 			} else if (tipo == 'u') {
 				System.out.print("Digite a data do produto (dd/MM/yyyy): ");
 				String data = sc.next();
 				LocalDate dataFabricacao = LocalDate.parse(data, fmt);
-				list.add(new ProdutoUsado(name, price, dataFabricacao));
+				list.add(new ProdutoUsado(nome, price, dataFabricacao));
 			} else {
-				list.add(new Produto(name, price));
+				list.add(new Produto(nome, price));
 			}
 		}
 		

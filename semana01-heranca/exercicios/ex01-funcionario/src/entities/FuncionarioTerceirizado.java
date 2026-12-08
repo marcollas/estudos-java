@@ -7,8 +7,8 @@ public class FuncionarioTerceirizado extends Funcionario{
 		super();
 	}
 
-	public FuncionarioTerceirizado(String name, Integer horas, Double valorPorHora, Double despesaAdicional) {
-		super(name, horas, valorPorHora);
+	public FuncionarioTerceirizado(String nome, Integer horas, Double valorPorHora, Double despesaAdicional) {
+		super(nome, horas, valorPorHora);
 		this.despesaAdicional = despesaAdicional;
 	}
 
@@ -23,6 +23,11 @@ public class FuncionarioTerceirizado extends Funcionario{
 	@Override
 	public double pagamento() {
 		return getHoras() * getValorPorHora() + (despesaAdicional * 1.10);
+	}
+
+	@Override
+	public String tipo() {
+		return "Terceirizado";
 	}
 	
 

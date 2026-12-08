@@ -1,23 +1,23 @@
 package entities;
 
 public class Produto {
-	private String name;
+	private String nome;
 	private Double preco;
 	
 	public Produto() {
 	}
 
-	public Produto(String name, Double preco) {
-		this.name = name;
+	public Produto(String nome, Double preco) {
+		this.nome = nome;
 		this.preco = preco;
 	}
 
-	public String getName() {
-		return name;
+	public String getNome() {
+		return nome;
 	}
 
-	public void setName(String name) {
-		this.name = name;
+	public void setNome(String nome) {
+		this.nome = nome;
 	}
 
 	public Double getPreco() {
@@ -29,6 +29,6 @@ public class Produto {
 	}
 	
 	public String etiqueta() {
-		return String.format("%s - $%.2f", name, preco);
+		return String.format("%s - $%.2f", nome, preco);
 	}
 }

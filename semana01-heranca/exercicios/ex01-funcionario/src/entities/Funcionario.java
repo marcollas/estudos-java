@@ -1,26 +1,26 @@
 package entities;
 
 public class Funcionario {
-	private String name;
+	private String nome;
 	private Integer horas;
 	private Double valorPorHora;
 	
 	public Funcionario() {
 	}
 	
-	public Funcionario(String name, Integer horas, Double valorPorHora) {
-		this.name = name;
+	public Funcionario(String nome, Integer horas, Double valorPorHora) {
+		this.nome = nome;
 		this.horas = horas;
 		this.valorPorHora = valorPorHora;
 	}
 	
 
-	public String getName() {
-		return name;
+	public String getNome() {
+		return nome;
 	}
 
-	public void setName(String name) {
-		this.name = name;
+	public void setNome(String nome) {
+		this.nome = nome;
 	}
 
 	public Integer getHoras() {
@@ -41,6 +41,10 @@ public class Funcionario {
 	
 	public double pagamento() {
 		return horas * valorPorHora;
+	}
+
+	public String tipo() {
+		return "Funcionario";
 	}
 	
 }
